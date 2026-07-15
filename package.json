@@ -1,3 +1,17 @@
-"dependencies": {
-  "lodash": "4.17.19"
+{
+  "name": "ghas-lab-vulnerable-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Template Node.js app intentionally pinning vulnerable lodash for Dependabot testing.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "lodash": "4.17.19"
+  }
 }
